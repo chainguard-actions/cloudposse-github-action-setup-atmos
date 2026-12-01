@@ -1,6 +1,16 @@
 {
   "owner": "cloudposse",
   "repo": "github-action-setup-atmos",
-  "version": "",
-  "url": "https://github.com/cloudposse/github-action-setup-atmos"
+  "version": "v3.8.0",
+  "commit_sha": "0f4e8270f912595d1fc45c4fe1cd47c8de155f31",
+  "url": "https://github.com/cloudposse/github-action-setup-atmos",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/cloudposse/github-action-setup-atmos/v3.8.0/sha256-12b2809b10dede735a9a60ab7d66043dab4fa4f3401565f805fe38848970003a.tar.gz",
+    "sha256": "12b2809b10dede735a9a60ab7d66043dab4fa4f3401565f805fe38848970003a",
+    "size_bytes": 536676
+  }
 }
