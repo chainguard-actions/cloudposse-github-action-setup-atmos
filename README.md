@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.2.0 | [`v3.2.0`](https://github.com/chainguard-actions/cloudposse-github-action-setup-atmos/tree/v3.2.0) | [`89c34b2`](https://github.com/cloudposse/github-action-setup-atmos/commit/89c34b209108da66a27c8d6565d8d4b21dbdaa73) | — |
 | v3.6.0 | [`v3.6.0`](https://github.com/chainguard-actions/cloudposse-github-action-setup-atmos/tree/v3.6.0) | [`9e8d1e2`](https://github.com/cloudposse/github-action-setup-atmos/commit/9e8d1e2db56fe851a85871d5993d63e182b66536) | [`HARDENING.md`](https://github.com/chainguard-actions/cloudposse-github-action-setup-atmos/blob/v3.6.0/HARDENING.md) |
 | v3.7.0 | [`v3.7.0`](https://github.com/chainguard-actions/cloudposse-github-action-setup-atmos/tree/v3.7.0) | [`ad511fa`](https://github.com/cloudposse/github-action-setup-atmos/commit/ad511faf93143d80f9f73ebdbc00dbdcea6d6bb0) | [`HARDENING.md`](https://github.com/chainguard-actions/cloudposse-github-action-setup-atmos/blob/v3.7.0/HARDENING.md) |
+| v3.8.0 | [`v3.8.0`](https://github.com/chainguard-actions/cloudposse-github-action-setup-atmos/tree/v3.8.0) | [`0f4e827`](https://github.com/cloudposse/github-action-setup-atmos/commit/0f4e8270f912595d1fc45c4fe1cd47c8de155f31) | [`HARDENING.md`](https://github.com/chainguard-actions/cloudposse-github-action-setup-atmos/blob/v3.8.0/HARDENING.md) |
 
 ## Privacy
 
